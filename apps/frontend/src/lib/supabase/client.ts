@@ -1,14 +1,14 @@
 import { createClient } from "@supabase/supabase-js";
 
 /**
- * Not wired into any page yet — the mock data layer (`lib/data`) is still
- * the only thing components read from. This client exists so the swap to
- * real Supabase queries (build order step 5 in ../../../.claude/TODO.md)
- * is a same-interface change, not a new integration.
+ * Anon-key Supabase client — the only way `lib/data` reaches the catalog.
+ * Components never call this directly; they go through `lib/data`.
  *
  * Requires NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY in
- * .env.local (see .env.example). Until the user authenticates the Supabase
- * MCP server (`claude /mcp`) and those are set, calling this throws.
+ * .env.local (see .env.example); calling this without them throws. The key
+ * is RLS-restricted to public browsing and placing orders — writes need an
+ * admin session (`public.is_admin()`), so the service role key belongs in
+ * neither app.
  */
 export function getSupabaseClient() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
