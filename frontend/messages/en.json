@@ -143,7 +143,10 @@
       "lightlyPlayed": "Lightly played",
       "used": "Used"
     },
-    "soldBy": "Sold by"
+    "soldBy": "Sold by",
+    "yourListing": "Your listing",
+    "yourListingNote": "This is your own listing — buyers see an Add to cart button here. You can't order your own card; to test buying, sign in with a second account.",
+    "manageListing": "Manage on your Sell page"
   },
   "cart": {
     "title": "Your cart",
@@ -203,7 +206,7 @@
     "viewOrder": "View order",
     "total": "Total",
     "fieldsError": "Please fill in your name, city and address.",
-    "ownListing": "That's your own listing — you can't order it."
+    "ownListing": "“{name}” is your own listing — you can't order it. Remove it from your cart to continue."
   },
   "orderStatus": {
     "requested": "Requested",
@@ -316,7 +319,7 @@
     "saved": "Saved",
     "invalidPhone": "Enter an Iraqi mobile number, e.g. 0750 123 4567.",
     "tabListings": "My listings",
-    "tabOrders": "Orders",
+    "tabOrders": "Orders for my cards",
     "newListing": "New listing",
     "editListing": "Edit listing",
     "noListings": "You haven't listed anything yet.",
@@ -375,7 +378,9 @@
       "too_many_listings": "You've reached the listing limit.",
       "rate_limited": "Too many attempts — wait a minute and try again.",
       "migration": "Selling isn't switched on yet — the shop needs to finish setup."
-    }
+    },
+    "ordersHelp": "People who ordered your cards. Cards you bought yourself are in",
+    "myPurchases": "Account → Order history"
   },
   "aboutPage": {
     "kicker": "About us",

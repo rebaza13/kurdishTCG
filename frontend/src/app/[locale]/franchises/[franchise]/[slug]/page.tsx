@@ -136,10 +136,14 @@ export default async function ProductDetailPage({
           {franchiseData?.name ?? franchise}
         </Link>
         <span aria-hidden>/</span>
-        <Link href={`/franchises/${franchise}?set=${encodeURIComponent(product.set)}`} className="hover:text-[var(--color-accent)]">
-          {product.set}
-        </Link>
-        <span aria-hidden>/</span>
+        {product.set && (
+          <>
+            <Link href={`/franchises/${franchise}?set=${encodeURIComponent(product.set)}`} className="hover:text-[var(--color-accent)]">
+              {product.set}
+            </Link>
+            <span aria-hidden>/</span>
+          </>
+        )}
         <span className="text-[var(--color-text)]">{product.name}</span>
       </nav>
 
@@ -159,7 +163,7 @@ export default async function ProductDetailPage({
           <PriceTag value={product.price} className="text-3xl" />
 
           <dl className="grid grid-cols-2 gap-4 border-y-[length:var(--border-width)] border-[var(--color-border)] py-5">
-            <Field label={t("set")} value={product.set} />
+            {product.set && <Field label={t("set")} value={product.set} />}
             <Field label={t("type")} value={productType(product.type)} />
             {product.cardNumber && <Field label={t("cardNumber")} value={product.cardNumber} />}
             <Field label={t("condition")} value={conditionLabel(product.condition, t)} />

@@ -167,8 +167,10 @@ export default function CheckoutPage() {
           removeItem(data.productId);
           setError(t("stockError"));
         } else if (data.error === "own_listing") {
-          removeItem(data.productId);
-          setError(t("ownListing"));
+          // Keep it in the cart: emptying the cart would swap this page for
+          // "your cart is empty" and hide the explanation.
+          const own = items.find((i) => i.productId === data.productId);
+          setError(t("ownListing", { name: own?.name ?? "" }));
         } else if (data.error === "invalid_phone") {
           setPhoneError(t("phoneInvalid"));
         } else if (data.error === "missing_fields" || data.error === "field_too_long") {

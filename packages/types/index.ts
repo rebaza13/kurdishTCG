@@ -84,6 +84,8 @@ export interface Product {
   bundleItems?: BundleItem[];
   /** Set when a customer listed this (marketplace); null/undefined = the shop's own stock. */
   sellerName?: string | null;
+  /** The listing customer's user id — lets the UI stop them buying their own card. */
+  sellerId?: string | null;
   createdAt?: string;
 }
 

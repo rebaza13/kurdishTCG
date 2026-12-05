@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { useTranslations } from "next-intl";
 import { ProductCard } from "@/components/product-card";
 import { useCartStore } from "@/lib/cart-store";
+import { useCurrentUserId } from "@/lib/use-supabase-user";
 import type { Franchise, Product } from "@tcg/types";
 
 function prefersReducedMotion() {
@@ -53,6 +54,11 @@ function flyToCart(button: HTMLElement) {
   };
 }
 
+/** A customer's own marketplace listing — they can't buy it. */
+function isOwn(p: Product, userId: string | null) {
+  return !!userId && p.sellerId === userId;
+}
+
 /** Products shown per "page" of the homepage grid. */
 const PAGE_SIZE = 12;
 
@@ -61,6 +67,7 @@ export function HomeProductGrid({ products, franchises }: { products: Product[];
   const home = useTranslations("home");
   const franchisesT = useTranslations("franchises");
   const addItem = useCartStore((s) => s.addItem);
+  const userId = useCurrentUserId();
 
   const [filter, setFilter] = useState<string>("all");
   const [shown, setShown] = useState(PAGE_SIZE);
@@ -117,8 +124,11 @@ export function HomeProductGrid({ products, franchises }: { products: Product[];
               <button
                 type="button"
                 className="kt-add-btn"
-                aria-label={`${t("addToCart")}: ${p.name}`}
-                disabled={p.stock <= 0}
+                aria-label={
+                  isOwn(p, userId) ? `${t("yourListing")}: ${p.name}` : `${t("addToCart")}: ${p.name}`
+                }
+                title={isOwn(p, userId) ? t("yourListing") : undefined}
+                disabled={p.stock <= 0 || isOwn(p, userId)}
                 onClick={(e) => handleAdd(e, p)}
               >
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden>

@@ -107,7 +107,8 @@ function mapProductRow(row: ProductRow, locale: Locale): Product {
     franchise: row.franchise_slug as FranchiseSlug,
     type: row.product_type,
     name: pick(row, "name", locale),
-    set: row.set_name,
+    // Seller listings without a set are stored as "-" (column is NOT NULL).
+    set: row.set_name === "-" ? "" : row.set_name,
     cardNumber: row.card_number,
     rarity: row.rarity,
     price: Number(row.price),
@@ -119,6 +120,7 @@ function mapProductRow(row: ProductRow, locale: Locale): Product {
     stock: row.stock,
     bundleItems: parseBundleItems(row.bundle_items),
     sellerName: row.seller_id ? row.seller_name || "—" : null,
+    sellerId: row.seller_id ?? null,
     createdAt: row.created_at,
   };
 }
@@ -259,7 +261,7 @@ export async function getProducts(
   const page = filters.page ?? 1;
   const start = (page - 1) * pageSize;
   const items = filtered.slice(start, start + pageSize);
-  const sets = Array.from(new Set(all.map((p) => p.set))).sort();
+  const sets = Array.from(new Set(all.map((p) => p.set).filter(Boolean))).sort();
 
   return {
     items,

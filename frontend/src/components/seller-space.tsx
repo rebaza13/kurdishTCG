@@ -193,15 +193,18 @@ function SellerDashboard({ t }: { t: T }) {
   useEffect(() => {
     let cancelled = false;
     (async () => {
+      // Everything at once — each call verifies the session with Supabase,
+      // so running them one after another made the page sit on a spinner.
       const [profile, fr] = await Promise.all([
         api<{ whatsapp: string | null; name: string }>("/api/seller/profile"),
         getSupabaseClient().from("franchises").select("slug, name_en, name_ar, name_ckb").order("sort_order"),
+        loadListings(),
+        loadOrders(),
       ]);
       if (cancelled) return;
       setWhatsapp(profile.ok ? profile.data.whatsapp : null);
       setSellerName(profile.ok ? profile.data.name : "");
       setFranchises((fr.data as Franchise[] | null) ?? []);
-      await Promise.all([loadListings(), loadOrders()]);
     })();
     return () => {
       cancelled = true;
@@ -275,7 +278,15 @@ function SellerDashboard({ t }: { t: T }) {
           />
         )
       ) : (
-        <OrdersPanel t={t} orders={orders} onChanged={loadOrders} />
+        <>
+          <p className="-mt-4 text-xs text-[var(--color-text-muted)]">
+            {t("ordersHelp")}{" "}
+            <Link href="/account" className="text-[var(--color-accent)] hover:underline">
+              {t("myPurchases")}
+            </Link>
+          </p>
+          <OrdersPanel t={t} orders={orders} onChanged={loadOrders} />
+        </>
       )}
     </div>
   );
