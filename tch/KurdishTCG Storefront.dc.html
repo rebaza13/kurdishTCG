@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="design_doc_mode" content="canvas">
+<link rel="stylesheet" href="_ds/modernist-1d8d9590-cc72-4ec3-a029-747331087fe8/styles.css">
+<style>
+  body { background: #cfcbcb; }
+</style>
+</helmet>
+
+<div style="display:flex;flex-direction:column;gap:96px;padding:80px;background:#cfcbcb;font-family:var(--font-body)">
+
+  <div style="display:flex;flex-direction:column;gap:8px;max-width:900px">
+    <span style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#ec3013">Modernist · Static screens</span>
+    <h1 style="font-size:64px;margin:0;letter-spacing:-0.03em">KurdishTCG — Storefront UI</h1>
+    <p style="font-size:17px;max-width:62ch;margin-top:8px">Seven customer-facing screens on one grid shell. Each franchise owns an accent hue set at the same perceptual weight as the system red, so the pages theme fully without breaking the ink-on-ground rhythm.</p>
+  </div>
+
+  <!-- ══ 1. HOME ══ -->
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-family:var(--font-heading);font-weight:800">01 — Home · Desktop 1440</span>
+    <div data-screen-label="Home / Desktop" style="width:1440px;background:var(--color-bg);border:2px solid var(--color-text);box-shadow:var(--shadow-lg)">
+
+      <header style="display:flex;align-items:center;gap:40px;padding:18px 48px;border-bottom:2px solid var(--color-text)">
+        <span style="font-family:var(--font-heading);font-weight:800;font-size:20px;letter-spacing:-0.02em">KURDISH<span style="color:#ec3013">TCG</span></span>
+        <nav style="display:flex;gap:28px;font-size:14px">
+          <a href="#" aria-current="page" style="color:#ec3013;text-decoration:none">Shop</a>
+          <a href="#" style="color:var(--color-text);text-decoration:none">Franchises</a>
+          <a href="#" style="color:var(--color-text);text-decoration:none">New arrivals</a>
+          <a href="#" style="color:var(--color-text);text-decoration:none">Graded</a>
+          <a href="#" style="color:var(--color-text);text-decoration:none">Sell to us</a>
+        </nav>
+        <div style="display:flex;align-items:center;gap:12px;margin-left:auto">
+          <div style="display:flex;align-items:center;gap:8px;border:1px solid var(--color-divider);padding:7px 12px;width:260px">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="opacity:.55"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+            <span class="text-muted" style="font-size:13px">Search 41,208 cards</span>
+          </div>
+          <button class="btn btn-secondary btn-icon" aria-label="Account">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          </button>
+          <button class="btn btn-primary" style="gap:8px">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg>
+            Cart · 3
+          </button>
+        </div>
+      </header>
+
+      <div style="display:grid;grid-template-columns:1.15fr 1fr;border-bottom:2px solid var(--color-text)">
+        <div style="padding:64px 48px;display:flex;flex-direction:column;gap:24px;border-right:2px solid var(--color-text)">
+          <span style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#ec3013">Five franchises · one counter</span>
+          <h2 style="font-size:76px;line-height:.98;margin:0;letter-spacing:-0.035em">Cards<br>catalogued,<br>not dumped<br>in a bin.</h2>
+          <p style="font-size:16px;max-width:38ch;margin:0">Every single card is condition-graded, photographed front and back, and priced against the last thirty days of sales. No mystery lots.</p>
+          <div style="display:flex;gap:12px;margin-top:8px">
+            <a href="#" class="btn btn-primary" style="padding:14px 22px;font-size:15px">Browse the catalogue</a>
+            <a href="#" class="btn btn-secondary" style="padding:14px 22px;font-size:15px">This week's arrivals</a>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--color-text);margin-top:24px">
+            <div style="padding:20px 0"><div style="font-family:var(--font-heading);font-weight:800;font-size:32px;line-height:1">41,208</div><span class="text-muted" style="font-size:12px">cards in stock</span></div>
+            <div style="padding:20px 0 20px 20px;border-left:1px solid var(--color-divider)"><div style="font-family:var(--font-heading);font-weight:800;font-size:32px;line-height:1">99.4%</div><span class="text-muted" style="font-size:12px">grade accuracy</span></div>
+            <div style="padding:20px 0 20px 20px;border-left:1px solid var(--color-divider)"><div style="font-family:var(--font-heading);font-weight:800;font-size:32px;line-height:1">24h</div><span class="text-muted" style="font-size:12px">dispatch window</span></div>
+          </div>
+        </div>
+        <div style="position:relative;background:var(--color-neutral-300);min-height:600px;overflow:hidden">
+          <img src="https://picsum.photos/seed/tcg-hero-shelf/1000/1200" alt="Collector sorting graded trading cards into binders on a shop counter" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}">
+          <div style="position:absolute;left:0;bottom:0;background:#ec3013;color:var(--color-bg);padding:14px 20px;font-family:var(--font-heading);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase">Slab-graded · Erbil</div>
+        </div>
+      </div>
+
+      <div style="padding:48px;border-bottom:2px solid var(--color-text)">
+        <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px">
+          <h3 style="margin:0;font-size:28px">Shop by franchise</h3>
+          <a href="#" style="font-size:13px;color:#ec3013">All five →</a>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:1px solid var(--color-divider)">
+          <sc-for list="{{ franchises }}" as="f" hint-placeholder-count="5">
+            <a href="#" style="display:flex;flex-direction:column;gap:14px;padding:20px;text-decoration:none;color:var(--color-text);border-right:1px solid var(--color-divider)">
+              <div style="height:6px;background:{{ f.accent }}"></div>
+              <div style="aspect-ratio:1;background:var(--color-neutral-200);overflow:hidden">
+                <img src="{{ f.img }}" alt="{{ f.alt }}" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}">
+              </div>
+              <div style="display:flex;flex-direction:column;gap:2px">
+                <span style="font-family:var(--font-heading);font-weight:800;font-size:17px;line-height:1.15">{{ f.name }}</span>
+                <span class="text-muted" style="font-size:12px">{{ f.count }} cards</span>
+              </div>
+            </a>
+          </sc-for>
+        </div>
+      </div>
+
+      <div style="padding:48px">
+        <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px">
+          <h3 style="margin:0;font-size:28px">Featured this week</h3>
+          <div style="display:flex;gap:8px">
+            <button class="btn btn-secondary btn-icon" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"></path></svg></button>
+            <button class="btn btn-secondary btn-icon" aria-label="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"></path></svg></button>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:20px">
+          <sc-for list="{{ featured }}" as="c" hint-placeholder-count="5">
+            <article style="display:flex;flex-direction:column;gap:10px;background:var(--color-surface);border:1px solid var(--color-divider);padding:12px">
+              <div style="aspect-ratio:3/4;background:var(--color-neutral-200);overflow:hidden">
+                <img src="{{ c.img }}" alt="{{ c.alt }}" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}">
+              </div>
+              <span style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:{{ c.accent }}">{{ c.rarity }}</span>
+              <span style="font-family:var(--font-heading);font-weight:800;font-size:16px;line-height:1.2">{{ c.name }}</span>
+              <span class="text-muted" style="font-size:12px">{{ c.set }}</span>
+              <div style="display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--color-divider);padding-top:10px;margin-top:4px">
+                <span style="font-family:var(--font-heading);font-weight:800;font-size:18px">{{ c.price }}</span>
+                <button class="btn btn-ghost" style="font-size:12px">Add</button>
+              </div>
+            </article>
+          </sc-for>
+        </div>
+      </div>
+
+      <footer style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;padding:48px;border-top:2px solid var(--color-text);background:var(--color-text);color:var(--color-bg)">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <span style="font-family:var(--font-heading);font-weight:800;font-size:20px">KURDISH<span style="color:#ff563c">TCG</span></span>
+          <p style="font-size:13px;max-width:34ch;opacity:.75;margin:0">Graded singles and sealed product, shipped from Erbil since 2019.</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;font-size:13px"><span style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.55">Shop</span><span>All cards</span><span>Sealed boxes</span><span>Graded slabs</span></div>
+        <div style="display:flex;flex-direction:column;gap:8px;font-size:13px"><span style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.55">Support</span><span>Shipping</span><span>Returns</span><span>Grading scale</span></div>
+        <div style="display:flex;flex-direction:column;gap:8px;font-size:13px"><span style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.55">Company</span><span>About</span><span>Sell to us</span><span>Contact</span></div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ══ 2. FRANCHISE LISTING ══ -->
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-family:var(--font-heading);font-weight:800">02 — Franchise listing · Desktop 1440</span>
+    <div data-screen-label="Franchises / Desktop" style="width:1440px;background:var(--color-bg);border:2px solid var(--color-text);box-shadow:var(--shadow-lg)">
+      <header style="display:flex;align-items:center;gap:40px;padding:18px 48px;border-bottom:2px solid var(--color-text)">
+        <span style="font-family:var(--font-heading);font-weight:800;font-size:20px;letter-spacing:-0.02em">KURDISH<span style="color:#ec3013">TCG</span></span>
+        <nav style="display:flex;gap:28px;font-size:14px">
+          <a href="#" style="color:var(--color-text);text-decoration:none">Shop</a>
+          <a href="#" aria-current="page" style="color:#ec3013;text-decoration:none">Franchises</a>
+          <a href="#" style="color:var(--color-text);text-decoration:none">New arrivals</a>
+          <a href="#" style="color:var(--color-text);text-decoration:none">Graded</a>
+        </nav>
+        <button class="btn btn-secondary" style="margin-left:auto">Cart · 3</button>
+      </header>
+
+      <div style="padding:56px 48px 40px;border-bottom:2px solid var(--color-text);display:flex;align-items:flex-end;justify-content:space-between;gap:48px">
+        <div>
+          <span style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#ec3013">Catalogue</span>
+          <h2 style="font-size:56px;margin:8px 0 0;letter-spacing:-0.03em">Five franchises</h2>
+        </div>
+        <p class="text-muted" style="font-size:15px;max-width:44ch;margin:0">Each franchise keeps its own accent, badge and grading scale — the shell, grid and type stay identical so cross-shopping never feels like a different store.</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(2,1fr)">
+        <sc-for list="{{ franchises }}" as="f" hint-placeholder-count="5">
+          <a href="#" style="display:grid;grid-template-columns:200px 1fr;gap:24px;padding:28px;text-decoration:none;color:var(--color-text);border-right:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)">
+            <div style="aspect-ratio:3/4;background:var(--color-neutral-200);overflow:hidden;border-top:6px solid {{ f.accent }}">
+              <img src="{{ f.img }}" alt="{{ f.alt }}" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}">
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px">
+              <span style="display:inline-flex;align-self:flex-start;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--color-bg);background:{{ f.accent }};padding:4px 10px">{{ f.badge }}</span>
+              <h4 style="margin:0;font-size:26px;letter-spacing:-0.02em">{{ f.name }}</h4>
+              <p style="font-size:13px;margin:0;opacity:.8">{{ f.blurb }}</p>
+              <div style="margin-top:auto;display:flex;gap:20px;border-top:1px solid var(--color-divider);padding-top:12px">
+                <div><div style="font-family:var(--font-heading);font-weight:800;font-size:18px">{{ f.count }}</div><span class="text-muted" style="font-size:11px">cards</span></div>
+                <div><div style="font-family:var(--font-heading);font-weight:800;font-size:18px">{{ f.sets }}</div><span class="text-muted" style="font-size:11px">sets</span></div>
+                <div><div style="font-family:var(--font-heading);font-weight:800;font-size:18px">{{ f.from }}</div><span class="text-muted" style="font-size:11px">from</span></div>
+              </div>
+            </div>
+          </a>
+        </sc-for>
+        <div style="display:flex;flex-direction:column;justify-content:center;gap:12px;padding:28px;background:#ec3013;color:var(--color-bg);border-bottom:1px solid var(--color-divider)">
+          <span style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.8">Coming Q4</span>
+          <h4 style="margin:0;font-size:30px;color:var(--color-bg);letter-spacing:-0.02em">Two more franchises land in November.</h4>
+          <p style="font-size:13px;margin:0;opacity:.85;max-width:34ch">Put your email on the list and we'll send the pre-order window twelve hours early.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 3. PRODUCT LISTING ══ -->
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-family:var(--font-heading);font-weight:800">03 — Product listing, franchise-themed · Desktop 1440</span>
+    <div data-screen-label="Listing / Desktop" style="width:1440px;background:var(--color-bg);border:2px solid var(--color-text);box-shadow:var(--shadow-lg)">
+      <header style="display:flex;align-items:center;gap:40px;padding:18px 48px;border-bottom:2px solid var(--color-text)">
+        <span style="font-family:var(--font-heading);font-weight:800;font-size:20px;letter-spacing:-0.02em">KURDISH<span style="color:#1150d4">TCG</span></span>
+        <nav style="display:flex;gap:28px;font-size:14px">
+          <a href="#" aria-current="page" style="color:#1150d4;text-decoration:none">Shop</a>
+          <a href="#" style="color:var(--color-text);text-decoration:none">Franchises</a>
+          <a href="#" style="color:var(--color-text);text-decoration:none">New arrivals</a>
+        </nav>
+        <button class="btn btn-secondary" style="margin-left:auto">Cart · 3</button>
+      </header>
+
+      <div style="background:#1150d4;color:var(--color-bg);padding:40px 48px;display:flex;align-items:flex-end;justify-content:space-between;gap:40px">
+        <div>
+          <span style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.8">Franchise 02 · Lego Legends</span>
+          <h2 style="font-size:52px;margin:10px 0 0;color:var(--color-bg);letter-spacing:-0.03em">Lego Legends</h2>
+        </div>
+        <span style="font-size:13px;opacity:.85">1,904 cards · 11 sets · from $1.20</span>
+      </div>
+
+      <div style="display:grid;grid-template-columns:240px 1fr">
+        <aside style="border-right:2px solid var(--color-text);padding:28px 24px;display:flex;flex-direction:column;gap:28px">
+          <div>
+            <h6 style="margin:0 0 12px">Rarity</h6>
+            <div style="display:flex;flex-direction:column;gap:10px;font-size:13px">
+              <label class="radio"><input type="radio" name="r1" checked><span class="dot"></span>All rarities</label>
+              <label class="radio"><input type="radio" name="r1"><span class="dot"></span>Secret Rare</label>
+              <label class="radio"><input type="radio" name="r1"><span class="dot"></span>Ultra Rare</label>
+              <label class="radio"><input type="radio" name="r1"><span class="dot"></span>Holo Rare</label>
+              <label class="radio"><input type="radio" name="r1"><span class="dot"></span>Common</label>
+            </div>
+          </div>
+          <hr class="hr" style="margin:0">
+          <div>
+            <h6 style="margin:0 0 12px">Price</h6>
+            <div style="display:flex;gap:8px;align-items:center">
+              <input class="input" value="$0" aria-label="Minimum price">
+              <span class="text-muted">—</span>
+              <input class="input" value="$400" aria-label="Maximum price">
+            </div>
+          </div>
+          <hr class="hr" style="margin:0">
+          <div>
+            <h6 style="margin:0 0 12px">Set</h6>
+            <div style="display:flex;flex-direction:column;gap:8px;font-size:13px">
+              <label class="radio"><input type="checkbox" checked><span class="dot"></span>Bricks of Ninjago</label>
+              <label class="radio"><input type="checkbox"><span class="dot"></span>Castle Siege</label>
+              <label class="radio"><input type="checkbox"><span class="dot"></span>Space Classic</label>
+              <label class="radio"><input type="checkbox"><span class="dot"></span>Monkie Kid</label>
+            </div>
+          </div>
+          <hr class="hr" style="margin:0">
+          <div>
+            <h6 style="margin:0 0 12px">Condition</h6>
+            <div class="seg" style="display:flex"><label class="seg-opt"><input type="radio" name="c1" checked>Any</label><label class="seg-opt"><input type="radio" name="c1">NM</label><label class="seg-opt"><input type="radio" name="c1">Graded</label></div>
+          </div>
+        </aside>
+
+        <div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 32px;border-bottom:1px solid var(--color-divider)">
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+              <span class="text-muted" style="font-size:12px">184 results</span>
+              <span style="display:inline-flex;align-items:center;gap:6px;font-size:11px;border:1px solid #1150d4;color:#1150d4;padding:3px 10px">Bricks of Ninjago
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+              </span>
+              <span style="display:inline-flex;align-items:center;gap:6px;font-size:11px;border:1px solid #1150d4;color:#1150d4;padding:3px 10px">In stock
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+              </span>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px">
+              <span class="text-muted" style="font-size:12px">Sort</span>
+              <div style="display:flex;align-items:center;gap:10px;border:1px solid var(--color-divider);padding:7px 12px;font-size:13px">Price · low to high
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"></path></svg>
+              </div>
+            </div>
+          </div>
+
+          <div style="padding:32px;display:grid;gap:20px;grid-template-columns:{{ listingGrid }}">
+            <sc-for list="{{ lego }}" as="c" hint-placeholder-count="8">
+              <article style="display:flex;flex-direction:column;gap:10px;background:var(--color-surface);border:1px solid var(--color-divider);padding:12px">
+                <div style="aspect-ratio:3/4;background:var(--color-neutral-200);overflow:hidden">
+                  <img src="{{ c.img }}" alt="{{ c.alt }}" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}">
+                </div>
+                <span style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#1150d4">{{ c.rarity }}</span>
+                <span style="font-family:var(--font-heading);font-weight:800;font-size:16px;line-height:1.2">{{ c.name }}</span>
+                <span class="text-muted" style="font-size:12px">{{ c.set }}</span>
+                <div style="display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--color-divider);padding-top:10px;margin-top:4px">
+                  <span style="font-family:var(--font-heading);font-weight:800;font-size:18px">{{ c.price }}</span>
+                  <button class="btn" style="background:#1150d4;color:var(--color-bg);font-size:12px;padding:6px 12px">Add</button>
+                </div>
+              </article>
+            </sc-for>
+          </div>
+
+          <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 32px;border-top:1px solid var(--color-divider)">
+            <span class="text-muted" style="font-size:12px">Showing 1–8 of 184</span>
+            <div style="display:flex;gap:4px;align-items:center">
+              <button class="btn btn-secondary btn-icon" aria-label="Previous page"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"></path></svg></button>
+              <button class="btn" style="background:#1150d4;color:var(--color-bg);width:36px;height:36px;padding:0">1</button>
+              <button class="btn btn-secondary" style="width:36px;height:36px;padding:0">2</button>
+              <button class="btn btn-secondary" style="width:36px;height:36px;padding:0">3</button>
+              <span class="text-muted" style="padding:0 6px">…</span>
+              <button class="btn btn-secondary" style="width:36px;height:36px;padding:0">23</button>
+              <button class="btn btn-secondary btn-icon" aria-label="Next page"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"></path></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 4. PRODUCT DETAIL ══ -->
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-family:var(--font-heading);font-weight:800">04 — Product detail · Desktop 1440</span>
+    <div data-screen-label="Product detail / Desktop" style="width:1440px;background:var(--color-bg);border:2px solid var(--color-text);box-shadow:var(--shadow-lg)">
+      <header style="display:flex;align-items:center;gap:40px;padding:18px 48px;border-bottom:2px solid var(--color-text)">
+        <span style="font-family:var(--font-heading);font-weight:800;font-size:20px;letter-spacing:-0.02em">KURDISH<span style="color:#ec3013">TCG</span></span>
+        <nav style="display:flex;gap:10px;font-size:13px;color:color-mix(in srgb,var(--color-text) 60%,transparent)">
+          <span>Shop</span><span>/</span><span>Pokémon</span><span>/</span><span>Evolving Skies</span><span>/</span><span style="color:var(--color-text)">Umbreon VMAX</span>
+        </nav>
+        <button class="btn btn-secondary" style="margin-left:auto">Cart · 3</button>
+      </header>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;border-bottom:2px solid var(--color-text)">
+        <div style="display:grid;grid-template-columns:96px 1fr;gap:16px;padding:40px 48px;border-right:2px solid var(--color-text)">
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <sc-for list="{{ thumbs }}" as="t" hint-placeholder-count="4">
+              <div style="aspect-ratio:3/4;background:var(--color-neutral-200);overflow:hidden;border:1px solid var(--color-divider)">
+                <img src="{{ t.img }}" alt="{{ t.alt }}" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}">
+              </div>
+            </sc-for>
+          </div>
+          <div style="background:var(--color-neutral-200);overflow:hidden;border-top:6px solid #ec3013">
+            <img src="https://picsum.photos/seed/tcg-umbreon-front/900/1200" alt="Front face of the Umbreon VMAX alternate-art card in a graded slab" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}">
+          </div>
+        </div>
+
+        <div style="padding:40px 48px;display:flex;flex-direction:column;gap:20px">
+          <div style="display:flex;gap:8px">
+            <span style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:#ec3013;color:var(--color-bg);padding:4px 10px">Secret Rare</span>
+            <span style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--color-text);padding:4px 10px">PSA 9</span>
+            <span style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--color-text);padding:4px 10px">Pokémon</span>
+          </div>
+          <h2 style="font-size:48px;margin:0;letter-spacing:-0.03em;line-height:1">Umbreon VMAX<br>Alternate Art</h2>
+          <p style="font-size:15px;margin:0;max-width:46ch">Evolving Skies 215/203. Centred, sharp corners, no surface scratching under a loupe. Slabbed by PSA in March 2025 and stored in a climate-controlled case since.</p>
+
+          <div style="display:flex;align-items:flex-end;gap:16px;border-top:2px solid var(--color-text);border-bottom:2px solid var(--color-text);padding:20px 0">
+            <span style="font-family:var(--font-heading);font-weight:800;font-size:44px;line-height:1">$384.00</span>
+            <span class="text-muted" style="font-size:13px;padding-bottom:6px">was $419 · 30-day avg $391</span>
+          </div>
+
+          <div style="display:flex;gap:12px;align-items:center">
+            <div style="display:flex;align-items:center;border:1px solid var(--color-divider)">
+              <button class="btn" style="width:40px;height:44px;padding:0" aria-label="Decrease quantity">−</button>
+              <span style="width:44px;text-align:center;font-family:var(--font-heading);font-weight:800">1</span>
+              <button class="btn" style="width:40px;height:44px;padding:0" aria-label="Increase quantity">+</button>
+            </div>
+            <button class="btn btn-primary" style="flex:1;padding:14px 22px;font-size:15px;justify-content:flex-start">Add to cart — $384.00</button>
+            <button class="btn btn-secondary btn-icon" style="width:44px;height:44px" aria-label="Save to wishlist">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>
+            </button>
+          </div>
+          <span class="text-muted" style="font-size:12px">Only 1 in stock · ships from Erbil within 24h · free insured delivery over $150</span>
+
+          <table class="table" style="margin-top:12px">
+            <tbody>
+              <sc-for list="{{ specs }}" as="s" hint-placeholder-count="6">
+                <tr><th style="border-bottom:1px solid var(--color-divider);width:40%">{{ s.k }}</th><td>{{ s.v }}</td></tr>
+              </sc-for>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div style="padding:40px 48px">
+        <h3 style="margin:0 0 20px;font-size:26px">Related cards from Evolving Skies</h3>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:20px">
+          <sc-for list="{{ related }}" as="c" hint-placeholder-count="5">
+            <article style="display:flex;flex-direction:column;gap:8px">
+              <div style="aspect-ratio:3/4;background:var(--color-neutral-200);overflow:hidden">
+                <img src="{{ c.img }}" alt="{{ c.alt }}" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}">
+              </div>
+              <span style="font-family:var(--font-heading);font-weight:800;font-size:14px">{{ c.name }}</span>
+              <span class="text-muted" style="font-size:12px">{{ c.price }}</span>
+            </article>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 5. CART ══ -->
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-family:var(--font-heading);font-weight:800">05 — Cart page &amp; drawer · Desktop 1440</span>
+    <div data-screen-label="Cart / Desktop" style="width:1440px;background:var(--color-bg);border:2px solid var(--color-text);box-shadow:var(--shadow-lg);position:relative;overflow:hidden">
+      <header style="display:flex;align-items:center;gap:40px;padding:18px 48px;border-bottom:2px solid var(--color-text)">
+        <span style="font-family:var(--font-heading);font-weight:800;font-size:20px;letter-spacing:-0.02em">KURDISH<span style="color:#ec3013">TCG</span></span>
+        <nav style="display:flex;gap:28px;font-size:14px">
+          <a href="#" style="color:var(--color-text);text-decoration:none">Shop</a>
+          <a href="#" style="color:var(--color-text);text-decoration:none">Franchises</a>
+        </nav>
+        <button class="btn btn-primary" style="margin-left:auto">Cart · 3</button>
+      </header>
+
+      <div style="display:grid;grid-template-columns:1fr 380px;min-height:620px">
+        <div style="padding:40px 48px;border-right:2px solid var(--color-text)">
+          <h2 style="font-size:40px;margin:0 0 4px;letter-spacing:-0.03em">Your cart</h2>
+          <span class="text-muted" style="font-size:13px">3 cards · 2 franchises · reserved for 20 minutes</span>
+          <div style="margin-top:28px;border-top:2px solid var(--color-text)">
+            <sc-for list="{{ cart }}" as="i" hint-placeholder-count="3">
+              <div style="display:grid;grid-template-columns:76px 1fr auto;gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--color-divider)">
+                <div style="aspect-ratio:3/4;background:var(--color-neutral-200);overflow:hidden;border-left:4px solid {{ i.accent }}">
+                  <img src="{{ i.img }}" alt="{{ i.alt }}" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}">
+                </div>
+                <div style="display:flex;flex-direction:column;gap:4px">
+                  <span style="font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:{{ i.accent }}">{{ i.franchise }} · {{ i.rarity }}</span>
+                  <span style="font-family:var(--font-heading);font-weight:800;font-size:18px">{{ i.name }}</span>
+                  <span class="text-muted" style="font-size:12px">{{ i.set }} · {{ i.cond }}</span>
+                  <button class="btn btn-ghost" style="align-self:flex-start;font-size:12px;margin-top:4px">Remove</button>
+                </div>
+                <div style="display:flex;align-items:center;gap:24px">
+                  <div style="display:flex;align-items:center;border:1px solid var(--color-divider)">
+                    <button class="btn" style="width:34px;height:36px;padding:0" aria-label="Decrease quantity">−</button>
+                    <span style="width:34px;text-align:center;font-family:var(--font-heading);font-weight:800;font-size:14px">{{ i.qty }}</span>
+                    <button class="btn" style="width:34px;height:36px;padding:0" aria-label="Increase quantity">+</button>
+                  </div>
+                  <span style="font-family:var(--font-heading);font-weight:800;font-size:20px;width:90px;text-align:right">{{ i.total }}</span>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+          <a href="#" style="display:inline-block;margin-top:24px;font-size:13px;color:#ec3013">← Keep browsing Pokémon</a>
+        </div>
+
+        <aside style="padding:40px 32px;display:flex;flex-direction:column;gap:16px;background:var(--color-surface)">
+          <h4 style="margin:0;font-size:20px">Order summary</h4>
+          <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;border-top:2px solid var(--color-text);padding-top:16px">
+            <div style="display:flex;justify-content:space-between"><span class="text-muted">Subtotal</span><span>$471.50</span></div>
+            <div style="display:flex;justify-content:space-between"><span class="text-muted">Insured shipping</span><span>Free</span></div>
+            <div style="display:flex;justify-content:space-between"><span class="text-muted">Est. duties</span><span>$18.00</span></div>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:4px">
+            <input class="input" placeholder="Promo code" aria-label="Promo code">
+            <button class="btn btn-secondary">Apply</button>
+          </div>
+          <div style="display:flex;align-items:baseline;justify-content:space-between;border-top:2px solid var(--color-text);padding-top:16px;margin-top:8px">
+            <span style="font-family:var(--font-heading);font-weight:800;font-size:16px">Total</span>
+            <span style="font-family:var(--font-heading);font-weight:800;font-size:32px">$489.50</span>
+          </div>
+          <button class="btn btn-primary btn-block" style="padding:14px 18px;font-size:15px">Checkout</button>
+          <span class="text-muted" style="font-size:11px">Cards are reserved once you reach the payment step. Grading certificates travel with every slab.</span>
+        </aside>
+      </div>
+    </div>
+
+    <span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-family:var(--font-heading);font-weight:800;margin-top:24px">05b — Cart drawer, overlay state</span>
+    <div data-screen-label="Cart drawer" style="width:520px;background:var(--color-bg);border:2px solid var(--color-text);box-shadow:var(--shadow-lg);display:flex;flex-direction:column">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 24px;border-bottom:2px solid var(--color-text)">
+        <h4 style="margin:0;font-size:18px">Cart · 3 cards</h4>
+        <button class="btn btn-secondary btn-icon" aria-label="Close cart"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+      </div>
+      <sc-for list="{{ cart }}" as="i" hint-placeholder-count="3">
+        <div style="display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:16px 24px;border-bottom:1px solid var(--color-divider)">
+          <div style="aspect-ratio:3/4;background:var(--color-neutral-200);overflow:hidden;border-left:3px solid {{ i.accent }}">
+            <img src="{{ i.img }}" alt="{{ i.alt }}" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}">
+          </div>
+          <div style="display:flex;flex-direction:column">
+            <span style="font-family:var(--font-heading);font-weight:800;font-size:14px">{{ i.name }}</span>
+            <span class="text-muted" style="font-size:11px">Qty {{ i.qty }} · {{ i.cond }}</span>
+          </div>
+          <span style="font-family:var(--font-heading);font-weight:800;font-size:15px">{{ i.total }}</span>
+        </div>
+      </sc-for>
+      <div style="padding:20px 24px;display:flex;flex-direction:column;gap:12px">
+        <div style="display:flex;align-items:baseline;justify-content:space-between"><span style="font-family:var(--font-heading);font-weight:800;font-size:14px">Subtotal</span><span style="font-family:var(--font-heading);font-weight:800;font-size:24px">$471.50</span></div>
+        <button class="btn btn-primary btn-block" style="padding:12px 16px">Checkout</button>
+        <button class="btn btn-secondary btn-block" style="padding:12px 16px;justify-content:flex-start">View full cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 6. CHECKOUT ══ -->
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-family:var(--font-heading);font-weight:800">06 — Checkout, UI only · Desktop 1440</span>
+    <div data-screen-label="Checkout / Desktop" style="width:1440px;background:var(--color-bg);border:2px solid var(--color-text);box-shadow:var(--shadow-lg)">
+      <header style="display:flex;align-items:center;gap:32px;padding:18px 48px;border-bottom:2px solid var(--color-text)">
+        <span style="font-family:var(--font-heading);font-weight:800;font-size:20px;letter-spacing:-0.02em">KURDISH<span style="color:#ec3013">TCG</span></span>
+        <div style="display:flex;gap:24px;margin-left:auto;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-family:var(--font-heading);font-weight:800">
+          <span style="color:#ec3013">01 Shipping</span>
+          <span style="opacity:.4">02 Payment</span>
+          <span style="opacity:.4">03 Review</span>
+        </div>
+      </header>
+
+      <div style="display:grid;grid-template-columns:1fr 380px;min-height:700px">
+        <div style="padding:40px 48px;border-right:2px solid var(--color-text);display:flex;flex-direction:column;gap:32px">
+          <div>
+            <h2 style="font-size:36px;margin:0 0 4px;letter-spacing:-0.03em">Checkout</h2>
+            <span class="text-muted" style="font-size:13px">Cards stay reserved for 20 minutes.</span>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:16px">
+            <h6 style="margin:0">Contact</h6>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+              <div class="field"><label for="ck-email">Email</label><input class="input" id="ck-email" value="hevi@example.com"></div>
+              <div class="field"><label for="ck-phone">Phone</label><input class="input" id="ck-phone" placeholder="+964 750 000 0000"></div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:16px;border-top:2px solid var(--color-text);padding-top:28px">
+            <h6 style="margin:0">Shipping address</h6>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+              <div class="field"><label for="ck-first">First name</label><input class="input" id="ck-first" value="Hevi"></div>
+              <div class="field"><label for="ck-last">Last name</label><input class="input" id="ck-last" value="Barzani"></div>
+            </div>
+            <div class="field"><label for="ck-street">Street address</label><input class="input" id="ck-street" value="Gulan Street 42, Apt 7"></div>
+            <div style="display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px">
+              <div class="field"><label for="ck-city">City</label><input class="input" id="ck-city" value="Erbil"></div>
+              <div class="field"><label for="ck-post">Postcode</label><input class="input" id="ck-post" value="44001"></div>
+              <div class="field"><label for="ck-country">Country</label><input class="input" id="ck-country" value="Iraq"></div>
+            </div>
+            <div class="field">
+              <label>Delivery</label>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:4px">
+                <label style="display:flex;gap:10px;align-items:flex-start;border:2px solid var(--color-text);padding:14px;cursor:pointer" class="radio"><input type="radio" name="ship" checked><span class="dot" style="margin-top:3px"></span><span style="display:flex;flex-direction:column"><span style="font-family:var(--font-heading);font-weight:800;font-size:14px">Insured standard — free</span><span class="text-muted" style="font-size:12px">3–5 working days, tracked</span></span></label>
+                <label style="display:flex;gap:10px;align-items:flex-start;border:1px solid var(--color-divider);padding:14px;cursor:pointer" class="radio"><input type="radio" name="ship"><span class="dot" style="margin-top:3px"></span><span style="display:flex;flex-direction:column"><span style="font-family:var(--font-heading);font-weight:800;font-size:14px">Express — $24</span><span class="text-muted" style="font-size:12px">Next working day, signature</span></span></label>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:16px;border-top:2px solid var(--color-text);padding-top:28px">
+            <h6 style="margin:0">Payment</h6>
+            <div class="field"><label for="ck-card">Card number</label><input class="input" id="ck-card" placeholder="0000 0000 0000 0000"></div>
+            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px">
+              <div class="field"><label for="ck-exp">Expiry</label><input class="input" id="ck-exp" placeholder="MM / YY"></div>
+              <div class="field"><label for="ck-cvc">CVC</label><input class="input" id="ck-cvc" placeholder="123"></div>
+              <div class="field"><label for="ck-zip">Billing postcode</label><input class="input" id="ck-zip" value="44001"></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;background:var(--color-accent-100);border-left:4px solid #ec3013;padding:12px 14px">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ae1800" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4M12 16h.01"></path></svg>
+              <span style="font-size:12px;color:#ae1800">Card number is incomplete — 16 digits required.</span>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-block" style="padding:16px 20px;font-size:16px">Review order</button>
+        </div>
+
+        <aside style="padding:40px 32px;display:flex;flex-direction:column;gap:16px;background:var(--color-surface)">
+          <h4 style="margin:0;font-size:18px">3 cards</h4>
+          <div style="display:flex;flex-direction:column;border-top:2px solid var(--color-text)">
+            <sc-for list="{{ cart }}" as="i" hint-placeholder-count="3">
+              <div style="display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--color-divider)">
+                <div style="aspect-ratio:3/4;background:var(--color-neutral-200);overflow:hidden;border-left:3px solid {{ i.accent }}">
+                  <img src="{{ i.img }}" alt="{{ i.alt }}" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}">
+                </div>
+                <div style="display:flex;flex-direction:column">
+                  <span style="font-family:var(--font-heading);font-weight:800;font-size:13px">{{ i.name }}</span>
+                  <span class="text-muted" style="font-size:11px">Qty {{ i.qty }}</span>
+                </div>
+                <span style="font-size:13px">{{ i.total }}</span>
+              </div>
+            </sc-for>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;font-size:13px">
+            <div style="display:flex;justify-content:space-between"><span class="text-muted">Subtotal</span><span>$471.50</span></div>
+            <div style="display:flex;justify-content:space-between"><span class="text-muted">Shipping</span><span>Free</span></div>
+            <div style="display:flex;justify-content:space-between"><span class="text-muted">Duties</span><span>$18.00</span></div>
+          </div>
+          <div style="display:flex;align-items:baseline;justify-content:space-between;border-top:2px solid var(--color-text);padding-top:14px">
+            <span style="font-family:var(--font-heading);font-weight:800;font-size:15px">Total</span>
+            <span style="font-family:var(--font-heading);font-weight:800;font-size:28px">$489.50</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 7. ACCOUNT ══ -->
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-family:var(--font-heading);font-weight:800">07 — Account: sign in &amp; order history · Desktop 1440</span>
+    <div data-screen-label="Account / Sign in" style="width:1440px;background:var(--color-bg);border:2px solid var(--color-text);box-shadow:var(--shadow-lg);display:grid;grid-template-columns:1fr 1fr">
+      <div style="padding:64px 48px;display:flex;flex-direction:column;gap:24px;border-right:2px solid var(--color-text)">
+        <span style="font-family:var(--font-heading);font-weight:800;font-size:20px;letter-spacing:-0.02em">KURDISH<span style="color:#ec3013">TCG</span></span>
+        <h2 style="font-size:44px;margin:16px 0 0;letter-spacing:-0.03em">Sign in</h2>
+        <p class="text-muted" style="font-size:14px;margin:0;max-width:40ch">Your grading certificates, saved searches and wishlist live here.</p>
+        <div class="seg" style="align-self:flex-start;margin-top:8px"><label class="seg-opt"><input type="radio" name="auth" checked>Sign in</label><label class="seg-opt"><input type="radio" name="auth">Create account</label></div>
+        <div style="display:flex;flex-direction:column;gap:16px;max-width:420px;margin-top:8px">
+          <div class="field"><label for="ac-email">Email</label><input class="input" id="ac-email" placeholder="you@example.com"></div>
+          <div class="field"><label for="ac-pass">Password</label><input class="input" id="ac-pass" type="password" placeholder="••••••••"></div>
+          <div style="display:flex;align-items:center;justify-content:space-between">
+            <label class="radio"><input type="checkbox" checked><span class="dot"></span>Keep me signed in</label>
+            <a href="#" style="font-size:13px;color:#ec3013">Forgot password?</a>
+          </div>
+          <button class="btn btn-primary btn-block" style="padding:14px 18px;font-size:15px">Sign in</button>
+          <hr class="hr">
+          <button class="btn btn-secondary btn-block" style="padding:12px 16px;justify-content:flex-start">Continue as guest</button>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column">
+        <div style="padding:40px 40px 24px">
+          <h4 style="margin:0 0 4px;font-size:22px">Order history</h4>
+          <span class="text-muted" style="font-size:12px">Placeholder — wired to the account API later.</span>
+        </div>
+        <div style="padding:0 40px">
+          <table class="table">
+            <thead><tr><th>Order</th><th>Date</th><th>Cards</th><th>Status</th><th style="text-align:right">Total</th></tr></thead>
+            <tbody>
+              <sc-for list="{{ orders }}" as="o" hint-placeholder-count="5">
+                <tr>
+                  <td style="font-family:var(--font-heading);font-weight:800">{{ o.id }}</td>
+                  <td class="text-muted">{{ o.date }}</td>
+                  <td>{{ o.cards }}</td>
+                  <td><span class="tag tag-accent">{{ o.status }}</span></td>
+                  <td style="text-align:right;font-family:var(--font-heading);font-weight:800">{{ o.total }}</td>
+                </tr>
+              </sc-for>
+            </tbody>
+          </table>
+        </div>
+        <div style="margin-top:auto;padding:32px 40px;background:var(--color-text);color:var(--color-bg);display:flex;flex-direction:column;gap:6px">
+          <span style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.6">Wishlist alert</span>
+          <span style="font-family:var(--font-heading);font-weight:800;font-size:24px;color:var(--color-bg)">Charizard VMAX dropped $34 this week.</span>
+          <a href="#" style="font-size:13px;color:#ff563c">See the listing →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MOBILE ══ -->
+  <sc-if value="{{ showMobile }}" hint-placeholder-val="{{ true }}">
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <span style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-family:var(--font-heading);font-weight:800">08 — Mobile 375</span>
+    <div style="display:flex;gap:40px;align-items:flex-start">
+
+      <div data-screen-label="Home / Mobile" style="width:375px;background:var(--color-bg);border:2px solid var(--color-text);box-shadow:var(--shadow-lg)">
+        <header style="display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:2px solid var(--color-text)">
+          <button class="btn btn-icon" aria-label="Menu" style="width:32px;height:32px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button>
+          <span style="font-family:var(--font-heading);font-weight:800;font-size:16px;margin-right:auto">KURDISH<span style="color:#ec3013">TCG</span></span>
+          <button class="btn btn-icon" aria-label="Search" style="width:32px;height:32px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></button>
+          <button class="btn btn-primary" style="height:36px;font-size:12px;padding:0 10px">3</button>
+        </header>
+        <div style="padding:24px 16px;border-bottom:2px solid var(--color-text);display:flex;flex-direction:column;gap:14px">
+          <span style="font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#ec3013">Five franchises · one counter</span>
+          <h2 style="font-size:40px;line-height:1;margin:0;letter-spacing:-0.03em">Cards catalogued, not dumped in a bin.</h2>
+          <a href="#" class="btn btn-primary btn-block" style="padding:14px 16px;font-size:15px;min-height:48px">Browse the catalogue</a>
+        </div>
+        <div style="background:var(--color-neutral-300);aspect-ratio:4/3;overflow:hidden;border-bottom:2px solid var(--color-text)">
+          <img src="https://picsum.photos/seed/tcg-hero-shelf/800/600" alt="Collector sorting graded trading cards into binders" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}">
+        </div>
+        <div style="padding:20px 16px">
+          <h3 style="margin:0 0 14px;font-size:20px">Shop by franchise</h3>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <sc-for list="{{ franchises }}" as="f" hint-placeholder-count="4">
+              <a href="#" style="display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--color-text);border:1px solid var(--color-divider);padding:10px;min-height:48px">
+                <div style="height:5px;background:{{ f.accent }}"></div>
+                <div style="aspect-ratio:1;background:var(--color-neutral-200);overflow:hidden"><img src="{{ f.img }}" alt="{{ f.alt }}" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}"></div>
+                <span style="font-family:var(--font-heading);font-weight:800;font-size:14px;line-height:1.15">{{ f.name }}</span>
+                <span class="text-muted" style="font-size:11px">{{ f.count }} cards</span>
+              </a>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+
+      <div data-screen-label="Listing / Mobile" style="width:375px;background:var(--color-bg);border:2px solid var(--color-text);box-shadow:var(--shadow-lg)">
+        <header style="display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:2px solid var(--color-text)">
+          <button class="btn btn-icon" aria-label="Back" style="width:32px;height:32px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"></path></svg></button>
+          <span style="font-family:var(--font-heading);font-weight:800;font-size:15px;margin-right:auto">Lego Legends</span>
+          <button class="btn btn-icon" aria-label="Cart" style="width:32px;height:32px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg></button>
+        </header>
+        <div style="background:#1150d4;color:var(--color-bg);padding:20px 16px">
+          <span style="font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.8">Franchise 02</span>
+          <h2 style="font-size:32px;margin:6px 0 0;color:var(--color-bg);letter-spacing:-0.03em">Lego Legends</h2>
+          <span style="font-size:12px;opacity:.85">1,904 cards · from $1.20</span>
+        </div>
+        <div style="display:flex;gap:8px;padding:12px 16px;border-bottom:1px solid var(--color-divider);position:sticky;top:0;background:var(--color-bg)">
+          <button class="btn btn-secondary" style="flex:1;min-height:44px;justify-content:flex-start;gap:8px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M7 12h10M10 18h4"></path></svg>Filters · 2</button>
+          <button class="btn btn-secondary" style="flex:1;min-height:44px;justify-content:flex-start">Price ↑</button>
+        </div>
+        <div style="padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <sc-for list="{{ lego }}" as="c" hint-placeholder-count="6">
+            <article style="display:flex;flex-direction:column;gap:6px;border:1px solid var(--color-divider);padding:8px">
+              <div style="aspect-ratio:3/4;background:var(--color-neutral-200);overflow:hidden"><img src="{{ c.img }}" alt="{{ c.alt }}" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}"></div>
+              <span style="font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#1150d4">{{ c.rarity }}</span>
+              <span style="font-family:var(--font-heading);font-weight:800;font-size:13px;line-height:1.15">{{ c.name }}</span>
+              <div style="display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--color-divider);padding-top:6px;margin-top:2px">
+                <span style="font-family:var(--font-heading);font-weight:800;font-size:15px">{{ c.price }}</span>
+                <button class="btn" style="background:#1150d4;color:var(--color-bg);font-size:11px;padding:6px 8px;min-height:32px">Add</button>
+              </div>
+            </article>
+          </sc-for>
+        </div>
+      </div>
+
+      <div data-screen-label="Cart / Mobile" style="width:375px;background:var(--color-bg);border:2px solid var(--color-text);box-shadow:var(--shadow-lg)">
+        <header style="display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:2px solid var(--color-text)">
+          <span style="font-family:var(--font-heading);font-weight:800;font-size:16px;margin-right:auto">Your cart</span>
+          <button class="btn btn-icon" aria-label="Close" style="width:32px;height:32px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+        </header>
+        <span class="text-muted" style="display:block;font-size:12px;padding:12px 16px 0">3 cards · reserved 20 min</span>
+        <div style="padding:8px 16px">
+          <sc-for list="{{ cart }}" as="i" hint-placeholder-count="3">
+            <div style="display:grid;grid-template-columns:60px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--color-divider)">
+              <div style="aspect-ratio:3/4;background:var(--color-neutral-200);overflow:hidden;border-left:3px solid {{ i.accent }}"><img src="{{ i.img }}" alt="{{ i.alt }}" style="width:100%;height:100%;object-fit:cover;filter:{{ artFilter }}"></div>
+              <div style="display:flex;flex-direction:column;gap:6px">
+                <span style="font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:{{ i.accent }}">{{ i.franchise }}</span>
+                <span style="font-family:var(--font-heading);font-weight:800;font-size:15px;line-height:1.15">{{ i.name }}</span>
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-top:4px">
+                  <div style="display:flex;align-items:center;border:1px solid var(--color-divider)">
+                    <button class="btn" style="width:36px;height:36px;padding:0" aria-label="Decrease quantity">−</button>
+                    <span style="width:30px;text-align:center;font-family:var(--font-heading);font-weight:800;font-size:13px">{{ i.qty }}</span>
+                    <button class="btn" style="width:36px;height:36px;padding:0" aria-label="Increase quantity">+</button>
+                  </div>
+                  <span style="font-family:var(--font-heading);font-weight:800;font-size:16px">{{ i.total }}</span>
+                </div>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+        <div style="padding:16px;display:flex;flex-direction:column;gap:10px;border-top:2px solid var(--color-text);background:var(--color-surface)">
+          <div style="display:flex;justify-content:space-between;font-size:13px"><span class="text-muted">Subtotal</span><span>$471.50</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:13px"><span class="text-muted">Duties</span><span>$18.00</span></div>
+          <div style="display:flex;align-items:baseline;justify-content:space-between;border-top:2px solid var(--color-text);padding-top:12px"><span style="font-family:var(--font-heading);font-weight:800;font-size:14px">Total</span><span style="font-family:var(--font-heading);font-weight:800;font-size:26px">$489.50</span></div>
+          <button class="btn btn-primary btn-block" style="padding:14px 16px;font-size:15px;min-height:48px">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;artStyle&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Grayscale&quot;,&quot;Full colour&quot;],&quot;default&quot;:&quot;Grayscale&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Art direction&quot;},&quot;showMobile&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Artboards&quot;},&quot;listingColumns&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:4,&quot;min&quot;:3,&quot;max&quot;:6,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Artboards&quot;}}">
+const IMG = (s, w, h) => `https://picsum.photos/seed/${s}/${w}/${h}`;
+
+const FRANCHISES = [
+  { name: "Pokémon", accent: "#ec3013", badge: "Since 1996", count: "18,402", sets: "42", from: "$0.40",
+    blurb: "Base Set through Paldean Fates, with every alternate art we can source. Real set data, real grades.",
+    seed: "tcg-f-pokemon" },
+  { name: "Lego Legends", accent: "#1150d4", badge: "Brick canon", count: "1,904", sets: "11", from: "$1.20",
+    blurb: "Minifig-era heroes and the Ninjago run. Strong mid-tier chase cards, low entry price.", seed: "tcg-f-lego" },
+  { name: "Avatar", accent: "#00788f", badge: "Four nations", count: "3,128", sets: "9", from: "$0.90",
+    blurb: "Bending-element sub-decks and the full Fire Nation foil chase. Quietly the fastest-moving line.", seed: "tcg-f-avatar" },
+  { name: "SpongeBob", accent: "#8f7000", badge: "Bikini Bottom", count: "2,540", sets: "7", from: "$0.60",
+    blurb: "Goofy, cheap, addictive. The best franchise to start a young collector on.", seed: "tcg-f-spongebob" },
+  { name: "Zootopia", accent: "#8536b0", badge: "Precinct 1", count: "1,266", sets: "5", from: "$1.80",
+    blurb: "Small print runs, so condition matters more here than anywhere else in the shop.", seed: "tcg-f-zootopia" },
+];
+
+const FEATURED = [
+  { name: "Umbreon VMAX", set: "Evolving Skies 215/203", rarity: "Secret Rare", price: "$384.00", accent: "#ec3013" },
+  { name: "Charizard VMAX", set: "Champion's Path 074/073", rarity: "Ultra Rare", price: "$248.50", accent: "#ec3013" },
+  { name: "Lloyd, Green Ninja", set: "Bricks of Ninjago 08/90", rarity: "Holo Rare", price: "$42.00", accent: "#1150d4" },
+  { name: "Azula, Blue Fire", set: "Fire Nation 14/72", rarity: "Ultra Rare", price: "$96.00", accent: "#00788f" },
+  { name: "Judy Hopps, Rookie", set: "Precinct One 02/60", rarity: "Secret Rare", price: "$61.00", accent: "#8536b0" },
+];
+
+const LEGO = [
+  { name: "Lloyd, Green Ninja", set: "Bricks of Ninjago 08/90", rarity: "Holo Rare", price: "$42.00" },
+  { name: "Kai, Fire Spinner", set: "Bricks of Ninjago 11/90", rarity: "Holo Rare", price: "$28.00" },
+  { name: "Black Falcon Knight", set: "Castle Siege 21/64", rarity: "Ultra Rare", price: "$74.50" },
+  { name: "Benny, Spaceship!", set: "Space Classic 03/48", rarity: "Secret Rare", price: "$132.00" },
+  { name: "Nya, Water Master", set: "Bricks of Ninjago 14/90", rarity: "Holo Rare", price: "$22.00" },
+  { name: "Monkie Kid, Staff", set: "Monkie Kid 07/55", rarity: "Ultra Rare", price: "$58.00" },
+  { name: "Wyldstyle, Builder", set: "Space Classic 19/48", rarity: "Holo Rare", price: "$19.50" },
+  { name: "Emperor Garmadon", set: "Bricks of Ninjago 90/90", rarity: "Secret Rare", price: "$188.00" },
+];
+
+const RELATED = [
+  { name: "Rayquaza VMAX", price: "$212.00" },
+  { name: "Sylveon VMAX", price: "$96.50" },
+  { name: "Leafeon VSTAR", price: "$54.00" },
+  { name: "Glaceon VMAX", price: "$88.00" },
+  { name: "Dragonite V", price: "$34.00" },
+];
+
+const CART = [
+  { name: "Umbreon VMAX", set: "Evolving Skies", franchise: "Pokémon", rarity: "Secret Rare", cond: "PSA 9", qty: 1, total: "$384.00", accent: "#ec3013", seed: "tcg-umbreon-front" },
+  { name: "Benny, Spaceship!", set: "Space Classic", franchise: "Lego Legends", rarity: "Secret Rare", cond: "Near Mint", qty: 1, total: "$132.00", accent: "#1150d4", seed: "tcg-c-benny" },
+  { name: "Nya, Water Master", set: "Bricks of Ninjago", franchise: "Lego Legends", rarity: "Holo Rare", cond: "Near Mint", qty: 2, total: "$44.00", accent: "#1150d4", seed: "tcg-c-nya" },
+];
+
+const SPECS = [
+  { k: "Set", v: "Evolving Skies (2021)" },
+  { k: "Card number", v: "215/203" },
+  { k: "Rarity", v: "Secret Rare — Alternate Art" },
+  { k: "Grade", v: "PSA 9 · cert 71204488" },
+  { k: "Language", v: "English" },
+  { k: "Stock", v: "1 available" },
+];
+
+const ORDERS = [
+  { id: "KT-4188", date: "12 Sep 2026", cards: "3 cards", status: "Packing", total: "$489.50" },
+  { id: "KT-4021", date: "28 Aug 2026", cards: "1 card", status: "Delivered", total: "$212.00" },
+  { id: "KT-3894", date: "09 Aug 2026", cards: "6 cards", status: "Delivered", total: "$164.40" },
+  { id: "KT-3712", date: "22 Jul 2026", cards: "2 cards", status: "Delivered", total: "$77.00" },
+  { id: "KT-3550", date: "04 Jul 2026", cards: "4 cards", status: "Refunded", total: "$98.20" },
+];
+
+class Component extends DCLogic {
+  renderVals() {
+    const art = this.props.artStyle ?? "Grayscale";
+    const artFilter = art === "Grayscale" ? "grayscale(1) contrast(1.08)" : "none";
+    const cols = this.props.listingColumns ?? 4;
+    return {
+      artFilter,
+      showMobile: this.props.showMobile ?? true,
+      listingGrid: `repeat(${cols}, minmax(0,1fr))`,
+      franchises: FRANCHISES.map(f => ({ ...f, img: IMG(f.seed, 600, 600), alt: `${f.name} trading cards fanned out` })),
+      featured: FEATURED.map((c, i) => ({ ...c, img: IMG(`tcg-feat-${i}`, 600, 800), alt: `${c.name} card from ${c.set}` })),
+      lego: LEGO.map((c, i) => ({ ...c, img: IMG(`tcg-lego-${i}`, 600, 800), alt: `${c.name} card from ${c.set}` })),
+      related: RELATED.map((c, i) => ({ ...c, img: IMG(`tcg-rel-${i}`, 600, 800), alt: `${c.name} card` })),
+      cart: CART.map(i => ({ ...i, img: IMG(i.seed, 400, 540), alt: `${i.name} card` })),
+      thumbs: ["front", "back", "slab", "corner"].map(t => ({ img: IMG(`tcg-umbreon-${t}`, 300, 400), alt: `Umbreon VMAX — ${t} view` })),
+      specs: SPECS,
+      orders: ORDERS,
+    };
+  }
+}
+</script>
+</body>
+</html>
